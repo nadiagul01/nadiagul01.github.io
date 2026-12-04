@@ -55,11 +55,10 @@ I'm an MS Computer Science candidate at FAST-NUCES, Islamabad. My thesis asks ho
 
 ---
 
-<details>
-<summary><b>About this repository</b></summary>
-- `nadia.jpg` — profile photo
-- `Nadia_Gul_CV.pdf` — CV used by the "Download CV" buttons
+<details> <summary><b>About this repository</b></summary>
+This repository hosts the website at https://nadiagul01.github.io using GitHub Pages.
 
-To update: upload a new file with the **same name** and commit. The site refreshes in about a minute.
-
+index.html — the whole website (one file, no build step)
+nadia.jpg — profile photo
+Nadia_Gul_CV.pdf — CV used by the "Download CV" buttons
 </details>
