@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nadia Gul — AI/ML Researcher</title>
+<meta name="description" content="Nadia Gul — AI/ML researcher working on resource-aware federated learning for IoT, explainable AI and MLOps. MS Computer Science, FAST-NUCES.">
+<meta property="og:title" content="Nadia Gul — AI/ML Researcher">
+<meta property="og:description" content="Resource-aware federated learning for IoT, explainable AI and MLOps.">
+<meta property="og:image" content="nadia.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23206fd0'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3ENG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,600;112,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Archivo:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, academic — a researcher's homepage, not a sales page.
+   IDEA: a federated network — Nadia is the server node, devices around her send model updates in.
+   PICTURE: her portrait as the central node on the portrait's own cobalt, client devices orbiting.
+   COLOUR+TYPE: portrait cobalt #206fd0 field, white paper below, ink #0f1f38, signal lime #d8f37a accent; Archivo wide + Source Serif 4.
+   LAYOUT: cobalt hero band edge to edge, then a left-aligned single column with a wide date gutter. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0c1626);--ink:light-dark(#0f1f38,#e8eef8);--soft:light-dark(#4a5a73,#a9b7cc);
+  --line:light-dark(#dfe6f0,#22324c);--tint:light-dark(#f2f6fc,#121f35);
+  --cobalt:#206fd0;--deep:light-dark(#1557ab,#8cbcff);--lime:#d8f37a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+h1,h2,h3,.sans{font-family:"Archivo",system-ui,sans-serif}
+h2{font-size:clamp(30px,4vw,40px);font-stretch:112%;font-weight:800;line-height:1.05;margin:0 0 28px;text-wrap:balance}
+h3{font-size:19px;font-weight:600;line-height:1.3;margin:0}
+a{color:var(--deep)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.wrap{max-width:1140px;margin:0 auto}
+.muted{color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--cobalt);color:#fff;border-bottom:1px solid rgba(255,255,255,.18)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);max-width:none}
+nav .me{font:800 18px "Archivo",sans-serif;font-stretch:112%;color:#fff;text-decoration:none;white-space:nowrap}
+nav .links{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav .links a{flex:none;color:#fff;text-decoration:none;font:500 15px "Archivo",sans-serif;padding:10px 12px;border-radius:8px}
+nav .links a:hover{background:rgba(255,255,255,.14)}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap;gap:0}nav .links{margin:0 -12px;width:calc(100% + 24px)}}
+</style>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Nadia Gul</a>
+    <div class="links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--cobalt);color:#fff;padding-top:clamp(36px,6vw,80px);padding-bottom:clamp(40px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(52px,9vw,104px);font-stretch:112%;font-weight:800;line-height:.95;margin:0 0 18px;letter-spacing:-.01em}
+.hero .role{font:600 clamp(19px,2.2vw,23px)/1.35 "Archivo",sans-serif;margin:0 0 18px;max-width:30ch}
+.hero p.lead{font-size:18px;max-width:52ch;margin:0 0 28px;color:#e3eeff}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font:600 16px "Archivo",sans-serif;text-decoration:none;border:2px solid #fff;color:#fff}
+.btn.solid{background:var(--lime);border-color:var(--lime);color:#0f1f38}
+.btn:hover{transform:translateY(-1px)}
+.net{position:relative;aspect-ratio:1;width:100%;max-width:520px;justify-self:center}
+.net svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.net .portrait{position:absolute;left:31%;top:31%;width:38%;height:38%;border-radius:50%;overflow:hidden;border:4px solid #fff;box-shadow:0 18px 40px rgba(6,30,70,.35)}
+.net .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.pkt{animation:travel 3.2s cubic-bezier(.5,0,.4,1) infinite}
+@keyframes travel{0%{offset-distance:0%;opacity:0}12%{opacity:1}88%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.net{max-width:400px;order:-1}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Nadia Gul</h1>
+      <p class="role">AI/ML researcher — federated learning for small, resource-limited devices</p>
+      <p class="lead">I'm an MS Computer Science candidate at FAST-NUCES, Islamabad. My thesis asks how IoT devices with little battery, memory and bandwidth can still train a shared model fairly. Alongside it I work on explainable AI, multimodal models and the MLOps that make results reproducible.</p>
+      <div class="cta">
+        <a class="btn solid" href="Nadia_Gul_CV.pdf">Download CV</a>
+        <a class="btn" href="mailto:nadiagul230200@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/nadiagul01">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/nadia-gul">LinkedIn</a>
+      </div>
+    </div>
+    <div class="net" aria-label="Diagram: Nadia at the centre of a federated network, with IoT devices sending model updates">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <defs>
+          <radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="196" fill="url(#glow)"/>
+        <circle cx="200" cy="200" r="150" fill="none" stroke="#fff" stroke-opacity=".28" stroke-dasharray="3 7"/>
+        <g id="clients"></g>
+      </svg>
+      <div class="portrait"><img src="nadia.jpg" alt="Portrait of Nadia Gul" width="480" height="480"></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink);margin-top:36px}
+.facts div{padding:16px 16px 4px 0;border-right:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts b{display:block;font:800 28px/1.1 "Archivo",sans-serif;font-stretch:112%}
+.facts span{font-size:15px;color:var(--soft)}
+.interests{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
+.interests li{font:500 15px "Archivo",sans-serif;padding:8px 14px;border-radius:999px;background:var(--tint);border:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+@media(max-width:760px){.two{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border:0}}
+</style>
+<section class="band" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="two">
+      <div>
+        <p style="margin-top:0">Federated learning lets many devices train one model without sharing their raw data. On real IoT hardware, though, devices differ widely in compute, energy and connectivity, and their data is rarely balanced. My MS thesis, <i>Resource-Aware Federated Learning for IoT — Efficient Client Selection and Lightweight Models</i>, designs client selection that respects those limits and aggregation that stays fair across devices.</p>
+        <p>My conference paper, RAFL, puts this into practice: a 0.62M-parameter model that beats the published VGG16 baseline on non-IID CIFAR-10 while spreading participation more fairly across devices. I evaluate on non-IID data splits and measure accuracy, convergence, communication cost and fairness together, because a model that is accurate but drains the weakest devices is not usable in the field.</p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:14px">Interests</h3>
+        <ul class="interests">
+          <li>Federated learning</li><li>Edge &amp; IoT intelligence</li><li>Lightweight deep models</li>
+          <li>Explainable AI</li><li>Vision–language models</li><li>Speech &amp; accent modelling</li><li>MLOps</li>
+        </ul>
+      </div>
+    </div>
+    <div class="facts sans">
+      <div><b>146</b><span>studies synthesised in my IEEE Access review</span></div>
+      <div><b>54×</b><span>fewer parameters than VGG16-based AdaptiveFL, at higher accuracy</span></div>
+      <div><b>2</b><span>courses as teaching assistant</span></div>
+      <div><b>3.26</b><span>MS CGPA, FAST-NUCES</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.alt{background:var(--tint)}
+.pub{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+.pub:last-child{border-bottom:1px solid var(--line)}
+.pub .tag{font:800 20px "Archivo",sans-serif;font-stretch:112%;color:var(--deep)}
+.pub .authors{margin:8px 0 0;font-size:16px}
+.pub .venue{font-style:italic;color:var(--soft);margin:2px 0 10px}
+.status{display:inline-block;font:600 13px "Archivo",sans-serif;padding:3px 10px;border-radius:999px;background:var(--lime);color:#0f1f38;margin-left:6px;vertical-align:2px}
+.pub ul{margin:0;padding-left:1.1em}
+</style>
+<section class="band alt" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <div class="pub">
+      <div class="tag">J1</div>
+      <div>
+        <h3>A Systematic Literature Review on Resource-Aware Federated Learning in IoT Environments: Challenges, Solutions, and Opportunities <span class="status">Under review</span></h3>
+        <p class="authors"><b>Nadia Gul</b>, Muhammad Mateen Yaqoob, Muhammad Ali Iqbal, Yeong-Jun Choi, Soo Kyun Kim</p>
+        <p class="venue">IEEE Access, 2026</p>
+        <ul>
+          <li>PRISMA-guided review: 2,273 records from IEEE Xplore, ACM Digital Library, SpringerLink and ScienceDirect, screened to 146 studies published 2022–2026.</li>
+          <li>Answers four questions — client selection, lightweight models, aggregation, and fairness under non-IID data — and measures the gaps: only 5 of 146 studies (3.4%) design all three components together, 4 (2.7%) test on physical hardware, and 5 (3.4%) report a per-client fairness metric.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pub">
+      <div class="tag">C1</div>
+      <div>
+        <h3>RAFL: Resource-Aware Federated Learning with Fairness- and Energy-Aware Client Selection in Resource-Constrained Networks <span class="status">Submitted</span></h3>
+        <p class="authors"><b>Nadia Gul</b>, Muhammad Mateen Yaqoob, Ayesha Kalsoom, Kashif Nasr</p>
+        <p class="venue">2026 IEEE Horizons of Information Technology and Engineering (HITE) · Data Science, Analysis, and Big Data track · Paper ID 167</p>
+        <ul>
+          <li>Extends AdaptiveFL's reinforcement-learning client selection with a soft capability gate (battery and network readiness), a fairness–energy reward, and a compact LiteNet backbone of 618,474 parameters.</li>
+          <li>On non-IID CIFAR-10 (100 clients, 1,000 rounds, 3 seeds): 80.28% best global accuracy at α = 0.3 — 1.29 points above the published VGG16-based AdaptiveFL — and 81.37% at α = 0.6, with 54× fewer parameters.</li>
+          <li>Against AdaptiveFL re-run under the same protocol: higher sub-model accuracy (79.41% vs 78.30%), fairer client selection (0.606 vs 0.548), lower simulated energy on every seed, and better final-round accuracy (74.68% vs 69.70%).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:26px 0;border-top:1px solid var(--line)}
+.tl .when{font:600 15px/1.4 "Archivo",sans-serif;color:var(--soft);white-space:nowrap}
+.tl .when em{display:inline-block;font-style:normal;color:#0f1f38;background:var(--lime);border-radius:999px;padding:1px 9px;margin-top:6px}
+.tl .org{color:var(--soft);margin:4px 0 10px;font-size:16px}
+.tl ul{margin:0;padding-left:1.1em}
+.tl ul li{display:list-item;padding:0;border:0;margin-bottom:6px}
+@media(max-width:640px){.tl li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <ol class="tl">
+      <li>
+        <div class="when">Nov 5 – Dec 5, 2026</div>
+        <div>
+          <h3>Data Science Intern</h3>
+          <p class="org">DecodeLabs · Remote · Instructor: Vishal Rajpoot</p>
+          <ul>
+            <li>Delivered four end-to-end projects: feature engineering, imbalanced classification, customer segmentation and NLP sentiment analysis (details under Projects).</li>
+            <li>Designed leak-free evaluation: split data first, kept scaling, resampling and vectorisation inside cross-validation, and used each test set only once.</li>
+            <li>Chose metrics suited to imbalanced data (PR-AUC, macro F1, recall) over accuracy, and documented the limits of every result.</li>
+            <li>Published each project as a reproducible GitHub repository; the feature pipeline adds Pandera data contracts, 25 pytest checks and GitHub Actions CI.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Aug 19, 2026 – Present<br><em>Current</em></div>
+        <div>
+          <h3>Teaching Assistant — Edge Computing and Intelligent Systems</h3>
+          <p class="org">FAST-NUCES, Islamabad · with Dr. Muhammad Mateen Yaqoob</p>
+          <ul>
+            <li>Evaluate student assignments and course projects against structured rubrics.</li>
+            <li>Prepare course documentation and supporting material.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Jun 1 – Aug 7, 2026</div>
+        <div>
+          <h3>Artificial Intelligence Intern</h3>
+          <p class="org">Genesys Research Lab · Summer Internship Program · Mentor: Dr. Muhammad Mateen Yaqoob</p>
+          <ul>
+            <li>Fine-tuned BLIP on Flickr8k for image captioning, improving METEOR by 29% over the baseline.</li>
+            <li>Explained predictions with Grad-CAM and LIME.</li>
+            <li>Built the MLOps pipeline (MLflow, DVC, FastAPI, Docker, GitHub Actions), wrote 20 pytest tests and shipped a live demo on Hugging Face Spaces.</li>
+            <li>Received a certificate for outstanding performance and exceptional competence.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Jan – May 2026</div>
+        <div>
+          <h3>Teaching Assistant — Data Visualization</h3>
+          <p class="org">FAST-NUCES, Islamabad · with Dr. Atif Mughees</p>
+          <ul>
+            <li>Graded assignments and projects with rubrics, and designed assignments aligned to learning objectives.</li>
+            <li>Gave students feedback on both technical understanding and how they present data.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <div class="when">Oct 2023 – Feb 2024</div>
+        <div>
+          <h3>Web Developer</h3>
+          <p class="org">Vantage Droid Private Limited</p>
+          <ul>
+            <li>Built a student login system, an SQL-backed admin panel and a responsive HTML/CSS/JavaScript interface.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column}
+.card .num{font:800 clamp(30px,4vw,38px)/1 "Archivo",sans-serif;font-stretch:112%;color:var(--deep);margin-bottom:4px}
+.card .numl{font:500 14px "Archivo",sans-serif;color:var(--soft);margin-bottom:16px}
+.card p{margin:10px 0 14px;font-size:16px}
+.card .stack{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px}
+.card .stack span{font:500 13px "Archivo",sans-serif;padding:3px 9px;border-radius:6px;background:var(--tint)}
+.group{font:600 15px "Archivo",sans-serif;color:var(--soft);margin:40px 0 14px}
+.group:first-of-type{margin-top:0}
+.g2{grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr))}
+#research-projects{grid-auto-flow:dense}
+@media(min-width:1000px){#research-projects .card:nth-child(-n+2){grid-column:span 2}}
+</style>
+<section class="band alt" id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <p class="group">Data Science Internship, DecodeLabs — November to December 2026</p>
+    <div class="grid g2" id="decode"></div>
+    <p class="group">Research and course projects</p>
+    <div class="grid" id="research-projects"></div>
+  </div>
+</section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.edu > div{border-top:2px solid var(--ink);padding-top:18px}
+.edu .meta{font:500 15px "Archivo",sans-serif;color:var(--soft);margin:6px 0 12px}
+@media(max-width:700px){.edu{grid-template-columns:1fr}}
+</style>
+<section class="band" id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="edu">
+      <div>
+        <h3>MS Computer Science</h3>
+        <p class="meta">FAST-NUCES, Islamabad · 2024 – present · CGPA 3.26</p>
+        <p style="margin:0">Thesis in progress: <i>Resource-Aware Federated Learning for IoT — Efficient Client Selection and Lightweight Models</i>, covering resource-aware client selection, synchronous/asynchronous/hybrid aggregation, and non-IID evaluation.</p>
+      </div>
+      <div>
+        <h3>BS Information Technology</h3>
+        <p class="meta">University of Sargodha · 2020 – 2024 · CGPA 3.29</p>
+        <p style="margin:0">Final-year project: <i>Badminton Ontology</i>, a semantic information-retrieval system built with the NeOn methodology that models player skills, strategies and equipment for intelligent coaching.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.certs{list-style:none;margin:0;padding:0}
+.certs li{display:grid;grid-template-columns:minmax(0,1fr) 40px 48px;gap:18px;align-items:baseline;padding:16px 0;border-top:1px solid var(--line)}
+.certs .t{font-weight:600}
+.certs .by{display:block;color:var(--soft);font-size:15px}
+.certs .y{font:600 15px "Archivo",sans-serif;color:var(--soft)}
+.certs a{font:600 15px "Archivo",sans-serif;white-space:nowrap}
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:24px 36px;margin-top:8px}
+.skills h3{font-size:16px;margin-bottom:6px}
+.skills p{margin:0;font-size:16px;color:var(--soft)}
+@media(max-width:560px){.certs li{grid-template-columns:minmax(0,1fr) 48px}.certs .y{display:none}}
+</style>
+<section class="band alt" id="certificates">
+  <div class="wrap two" style="grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)">
+    <div>
+      <h2>Certificates</h2>
+      <ul class="certs" id="certs"></ul>
+    </div>
+    <div>
+      <h2>Skills</h2>
+      <div class="skills" id="skills"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--cobalt);color:#fff}
+.contact h2{color:#fff}
+.contact p{max-width:56ch;color:#e3eeff;margin:0 0 26px}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 24px;margin:30px 0 0;font:500 16px "Archivo",sans-serif}
+.contact dt{color:#bcd5f7}
+.contact dd{margin:0}
+.contact dd a{color:#fff}
+footer{background:var(--cobalt);color:#bcd5f7;font:500 14px "Archivo",sans-serif;padding:20px max(5vw,18px);border-top:1px solid rgba(255,255,255,.18)}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I'm looking for PhD positions in federated learning, edge AI and trustworthy machine learning, and I'm happy to talk about research collaborations.</p>
+    <div class="cta">
+      <a class="btn solid" href="mailto:nadiagul230200@gmail.com">Email me</a>
+      <a class="btn" href="https://linkedin.com/in/nadia-gul">LinkedIn</a>
+      <a class="btn" href="https://github.com/nadiagul01">GitHub</a>
+      <a class="btn" href="Nadia_Gul_CV.pdf">Download CV</a>
+    </div>
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:nadiagul230200@gmail.com">nadiagul230200@gmail.com</a></dd>
+      <dt>Phone</dt><dd>+92 322 1028804</dd>
+      <dt>Based in</dt><dd>Islamabad, Pakistan</dd>
+    </dl>
+  </div>
+</section>
+<footer><div class="wrap">© 2026 Nadia Gul</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const decode=[
+  {t:"Credit card fraud detection",n:"74 / 95",nl:"frauds caught on an untouched test set, with only 9 false alarms",
+   d:"283,726 transactions, only 0.17% fraud. SMOTE ran inside imbalanced-learn pipelines for Logistic Regression and Random Forest, tuned with GridSearchCV on PR-AUC. Random Forest reached 77.9% recall, 89.2% precision and PR-AUC 0.815 on 56,746 held-out transactions. I also measured the leakage trap: applying SMOTE before cross-validation inflated PR-AUC from 0.752 to 0.998.",
+   s:["imbalanced-learn","SMOTE","Random Forest","GridSearchCV"]},
+  {t:"Review sentiment analysis",n:"0.854",nl:"macro F1 on 72,766 held-out reviews (ROC-AUC 0.966)",
+   d:"Classified 363,829 deduplicated Amazon Fine Food reviews. The NLTK pipeline uses POS-aware lemmatisation and a custom stop-word list that keeps negations, yielding 336 negation bigrams. TF-IDF is refitted inside every cross-validation fold; the final LinearSVC catches 89.3% of negative reviews.",
+   s:["NLTK","TF-IDF","Naive Bayes","LinearSVC"]},
+  {t:"Customer segmentation",n:"30.8% → 64.6%",nl:"of customers generate this share of revenue",
+   d:"Cleaned 2,240 records to 2,025 customers, log-transformed skewed features and standardised 20 features so income no longer held 99.95% of the variance. K = 3 in 3 PCA dimensions, chosen by Kneedle elbow and silhouette (0.387) and validated against the 15-component space (ARI 0.965). Clusters became three personas with marketing actions.",
+   s:["PCA","K-Means","Kneedle","Silhouette analysis"]},
+  {t:"Advanced EDA & feature engineering",n:"14.8%",nl:"lower MAE with KNN imputation than with the mean",
+   d:"A reproducible fit_transform / transform pipeline turns 1,200 raw e-commerce orders into analysis- and model-ready tables, guarded by Pandera data contracts and 25 automated tests. Benchmarked mean, median and KNN imputation on hidden values, capped IQR outliers, engineered 7 features and removed collinear ones (|r| > 0.80).",
+   s:["pandas","Pandera","pytest","GitHub Actions"]}
+];
+const research=[
+  {t:"Explainable image captioning",n:"+29%",nl:"METEOR over baseline",
+   d:"BLIP fine-tuned on Flickr8k, explained with Grad-CAM and LIME, and shipped with a full MLOps pipeline and a live Hugging Face demo. Genesys Research Lab, 2026.",
+   s:["BLIP","Grad-CAM","LIME","MLflow","Docker"]},
+  {t:"VSAA-AC: speaker-invariant accent classification",n:"GRL",nl:"adversarial training for unseen speakers",
+   d:"English accent classifier from MFCCs and vowel formants, with gradient reversal to remove speaker identity. Compared SVM, MLP and wav2vec2; validated with ablations, Macro-F1 and McNemar’s test. 2025.",
+   s:["PyTorch","wav2vec2","Librosa"]},
+  {t:"Breast cancer prediction",n:"96.3%",nl:"accuracy, with 98% recall",
+   d:"KNN and SVM on Breast Cancer Wisconsin (569 samples, 30 features). PCA and feature pruning cut dimensionality by up to 40% at minimal cost. 2025.",
+   s:["KNN","SVM","PCA"]},
+  {t:"Heart disease prediction",n:"~81.7%",nl:"accuracy with ensemble models",
+   d:"Decision Tree, Random Forest and Gradient Boosting, tuned and pruned against overfitting, with SHAP explanations and probability calibration proposed. 2025.",
+   s:["Ensembles","SHAP"]},
+  {t:"AI for clinical trial matching — systematic review",n:"4",nl:"databases reviewed: IEEE, PubMed, Springer, Scopus",
+   d:"Synthesised NLP, ML and hybrid approaches evaluated on MIMIC-III, n2c2 and ClinicalTrials.gov, and identified gaps for explainable AI in healthcare. 2025.",
+   s:["NLP","Systematic review"]},
+  {t:"Model-based testing in IoT — systematic review",n:"27",nl:"parameters used to evaluate each study",
+   d:"Compared five MBT studies on modelling approach, tool usability, empirical validation and CI/CD integration, and proposed directions for automated model inference. 2025.",
+   s:["IoT","UML/OCL","Timed automata"]},
+  {t:"FIFA data storytelling",n:"17,000+",nl:"players analysed",
+   d:"Interactive Tableau dashboards with KPIs and filters showing trends in rating, age and nationality. 2024.",
+   s:["Tableau"]}
+];
+const card=p=>`<article class="card"><div class="num">${esc(p.n)}</div><div class="numl">${esc(p.nl)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="stack">${p.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></article>`;
+document.getElementById('decode').innerHTML=decode.map(card).join('');
+document.getElementById('research-projects').innerHTML=research.map(card).join('');
+
+const certs=[
+  ["Natural Language Processing with Classification and Vector Spaces","DeepLearning.AI · Coursera","2026","https://coursera.org/verify/REEVLJ3ZYQ6L"],
+  ["Prompt Engineering for ChatGPT","Vanderbilt University · Coursera","2026","https://coursera.org/verify/4PQ0BHUBBJN2"],
+  ["Introduction to Generative AI","Google Cloud · completion badge","",""],
+  ["AWS Academy Graduate — Cloud Security Builder","AWS Academy · 12 hours","2025","https://www.credly.com/go/Ow9XQtMc"],
+  ["AWS Academy Graduate — Cloud Security Foundations","AWS Academy · 20 hours","2025","https://www.credly.com/go/6mZc9cZC"],
+  ["Introduction to AWS Cloud: Builder Labs Learning Plan","AWS Training & Certification","2025",""],
+  ["Programming for Everybody (Getting Started with Python)","University of Michigan · Coursera","2025","https://coursera.org/verify/47LYIH3YSW96"],
+  ["Write Professional Emails in English","Georgia Institute of Technology · Coursera","2025","https://coursera.org/verify/M3IKPEC9UYLL"],
+  ["The Complete 2023 Web Development Bootcamp","Udemy · 63 hours","2023",""]
+];
+document.getElementById('certs').innerHTML=certs.map(([t,b,y,u])=>`<li><div><span class="t">${esc(t)}</span><span class="by">${esc(b)}</span></div><span class="y">${esc(y)}</span>${u?`<a href="${esc(u)}">Verify</a>`:'<span></span>'}</li>`).join('');
+
+const skills=[
+  ["Federated learning","Flower, client selection, non-IID data, adaptive aggregation, lightweight IoT models"],
+  ["Deep learning","PyTorch, Transformers, BLIP, CNNs, wav2vec2, adversarial training"],
+  ["Machine learning","scikit-learn, imbalanced-learn, GridSearchCV, ensembles, SVM, KNN, K-Means, PCA, SMOTE"],
+  ["NLP & speech","NLTK, TF-IDF, Naive Bayes, Linear SVM, vector spaces, Librosa, Praat"],
+  ["Explainable AI","Grad-CAM, LIME, SHAP"],
+  ["MLOps","MLflow, DVC, FastAPI, Docker, GitHub Actions, pytest, Pandera, Hugging Face Spaces"],
+  ["Data & cloud","pandas, NumPy, SciPy, Matplotlib, Tableau, SQL, AWS"],
+  ["Research writing","LaTeX, systematic reviews, technical documentation"]
+];
+document.getElementById('skills').innerHTML=skills.map(([h,p])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+/* Federated network: client devices on a ring, sending updates to the centre */
+const g=document.getElementById('clients');
+const icons={
+  phone:'<rect x="-8" y="-13" width="16" height="26" rx="3" fill="none" stroke="#0f1f38" stroke-width="2"/><circle cx="0" cy="8" r="1.6" fill="#0f1f38"/>',
+  sensor:'<circle r="4" fill="#0f1f38"/><path d="M-9 -9a13 13 0 0 1 18 0M-6 -5a8 8 0 0 1 12 0" fill="none" stroke="#0f1f38" stroke-width="2" stroke-linecap="round"/>',
+  cam:'<rect x="-11" y="-7" width="22" height="15" rx="3" fill="none" stroke="#0f1f38" stroke-width="2"/><circle cy="0.5" r="4" fill="none" stroke="#0f1f38" stroke-width="2"/>',
+  watch:'<rect x="-7" y="-8" width="14" height="16" rx="4" fill="none" stroke="#0f1f38" stroke-width="2"/><path d="M-4 -8v-5h8v5M-4 8v5h8v-5" fill="none" stroke="#0f1f38" stroke-width="2"/>',
+  chip:'<rect x="-8" y="-8" width="16" height="16" rx="2" fill="none" stroke="#0f1f38" stroke-width="2"/><path d="M-4 -12v4M4 -12v4M-4 8v4M4 8v4M-12 -4h4M-12 4h4M8 -4h4M8 4h4" stroke="#0f1f38" stroke-width="2"/>'
+};
+const kinds=['phone','sensor','cam','watch','chip','phone','sensor','cam'];
+let html='';
+kinds.forEach((k,i)=>{
+  const a=(i/kinds.length)*Math.PI*2-Math.PI/2+.2, x=200+150*Math.cos(a), y=200+150*Math.sin(a);
+  const ex=200+80*Math.cos(a), ey=200+80*Math.sin(a);
+  html+=`<line x1="${x}" y1="${y}" x2="${ex}" y2="${ey}" stroke="#fff" stroke-opacity=".45" stroke-width="1.5"/>`;
+  html+=`<circle class="pkt" r="4.5" fill="#d8f37a" style="offset-path:path('M${x.toFixed(1)} ${y.toFixed(1)} L${ex.toFixed(1)} ${ey.toFixed(1)}');animation-delay:${(i*0.41).toFixed(2)}s"/>`;
+  const big=i%3===0;
+  html+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)})"><circle r="${big?27:23}" fill="#fff"/><circle r="${big?27:23}" fill="none" stroke="#d8f37a" stroke-width="${big?4:0}"/>${icons[k]}</g>`;
+});
+g.innerHTML=html;
+}
+</script>
+</body>
+</html>
