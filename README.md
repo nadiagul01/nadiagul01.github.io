@@ -57,10 +57,6 @@ I'm an MS Computer Science candidate at FAST-NUCES, Islamabad. My thesis asks ho
 
 <details>
 <summary><b>About this repository</b></summary>
-
-
-
-- `index.html` — the whole website (one file, no build step)
 - `nadia.jpg` — profile photo
 - `Nadia_Gul_CV.pdf` — CV used by the "Download CV" buttons
 
